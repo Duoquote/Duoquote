@@ -69,8 +69,8 @@ I write about the things I build on [blog.dq.ms](https://blog.dq.ms).
 
 <!-- posts:start -->
 - [Making a polyline codec fast in JavaScript](https://blog.dq.ms/making-polytini-fast), 2026-11-29
-- [polytini: a polyline codec that came out of a benchmark](https://blog.dq.ms/polytini), 2026-11-27
 - [How I run subagents: an orchestrator, a lead developer and the right order](https://blog.dq.ms/orchestrator-subagent-pattern), 2026-11-27
+- [polytini: a polyline codec that came out of a benchmark](https://blog.dq.ms/polytini), 2026-11-27
 <!-- posts:end -->
 
 ## Recently
