@@ -91,7 +91,7 @@ I write about the things I build on [blog.dq.ms](https://blog.dq.ms).
 **Updated**
 
 <!-- updated:start -->
-- [geotini](https://github.com/Duoquote/geotini), 2026-12-02
+- [geotini](https://github.com/Duoquote/geotini), 2026-12-04
 - [duo-web](https://github.com/Duoquote/duo-web), 2026-11-29
 - [polytini](https://github.com/Duoquote/polytini), 2026-11-29
 - [polyline-benchmark](https://github.com/Duoquote/polyline-benchmark), 2026-11-29
