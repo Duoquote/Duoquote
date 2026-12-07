@@ -82,6 +82,7 @@ I write about the things I build on [blog.dq.ms](https://blog.dq.ms).
 **Releases**
 
 <!-- releases:start -->
+- [geotini c-v0.1.0](https://github.com/Duoquote/geotini/releases/tag/c-v0.1.0), 2026-12-07
 - [claude-subs v0.4.0](https://github.com/Duoquote/claude-subs/releases/tag/v0.4.0), 2026-11-07
 <!-- releases:end -->
 
@@ -91,7 +92,7 @@ I write about the things I build on [blog.dq.ms](https://blog.dq.ms).
 **Updated**
 
 <!-- updated:start -->
-- [geotini](https://github.com/Duoquote/geotini), 2026-12-04
+- [geotini](https://github.com/Duoquote/geotini), 2026-12-07
 - [duo-web](https://github.com/Duoquote/duo-web), 2026-11-29
 - [polytini](https://github.com/Duoquote/polytini), 2026-11-29
 - [polyline-benchmark](https://github.com/Duoquote/polyline-benchmark), 2026-11-29
