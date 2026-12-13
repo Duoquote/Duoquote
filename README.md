@@ -92,7 +92,7 @@ I write about the things I build on [blog.dq.ms](https://blog.dq.ms).
 **Updated**
 
 <!-- updated:start -->
-- [geotini](https://github.com/Duoquote/geotini), 2026-12-08
+- [geotini](https://github.com/Duoquote/geotini), 2026-12-13
 - [logo-gen](https://github.com/Duoquote/logo-gen), 2026-12-07
 - [duo-web](https://github.com/Duoquote/duo-web), 2026-11-29
 - [polytini](https://github.com/Duoquote/polytini), 2026-11-29
